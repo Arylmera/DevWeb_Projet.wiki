@@ -1,6 +1,6 @@
 # Welcome to the DevWeb_Projet wiki!
 
-API localhost/api/
+API [localhost/api/](localhost/api/)
 ***
 API OpenLayers
 https://openlayers.org/en/latest/doc/
