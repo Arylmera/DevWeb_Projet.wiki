@@ -1,4 +1,4 @@
-Welcome to the DevWeb_Projet wiki!
+# Welcome to the DevWeb_Projet wiki!
 
 ***
 API OpenLayers
