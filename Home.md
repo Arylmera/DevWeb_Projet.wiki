@@ -1,6 +1,15 @@
 # Welcome to the DevWeb_Projet wiki!
 
-API [localhost/api/](localhost/api/)
 ***
-API map : [LeafLet](https://leafletjs.com/)
+Workshops:
+
+Lemer Guillaume: JS/Jquery Python Flask Node.JS Django Angular Git
+
 ***
+Technologie Utilisées: 
+
+***
+Documents Utilisés:
+
+***
+Rapports: 
