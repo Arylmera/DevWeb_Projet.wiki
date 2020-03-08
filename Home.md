@@ -2,5 +2,5 @@
 
 API [localhost/api/](localhost/api/)
 ***
-API map :[LeafLet](https://leafletjs.com/)
+API map : [LeafLet](https://leafletjs.com/)
 ***
