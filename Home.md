@@ -41,7 +41,7 @@ Dans le cadre d’un projet de protection de l’environnement à Louvain-la-Neu
 [Lien Rapport Overleaf](https://www.overleaf.com/read/jrtpynssgqvd)
 ***
 ## Schémas:
-
+![](https://github.com/Arylmera/DevWeb_Projet/blob/master/devWebRestAPI/db/sche%CC%81ma%20bdd.png)
 ***
 ## Trello:
 
