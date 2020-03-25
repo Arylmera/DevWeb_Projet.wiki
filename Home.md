@@ -14,6 +14,13 @@ Dans le cadre d’un projet de protection de l’environnement à Louvain-la-Neu
 * Angular
 * Git
 
+### Brochet Louis: 
+* React
+* Vue
+* Node.JS
+* Git
+* PHP
+
 ***
 ## Technologie Utilisées: 
 
