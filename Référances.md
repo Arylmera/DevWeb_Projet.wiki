@@ -4,7 +4,8 @@
 * [stackoverflow](https://stackoverflow.com/)
 * [stackexchange](https://french.stackexchange.com/)
 ## Formations :
-[Cours OpenClassroom Angular](https://openclassrooms.com/fr/courses/4668271-developpez-des-applications-web-avec-angular)
+* [Cours OpenClassroom Angular](https://openclassrooms.com/fr/courses/4668271-developpez-des-applications-web-avec-angular)
+* [Cours OpenClassroom Bootstrap](https://openclassrooms.com/fr/courses/1885491-prenez-en-main-bootstrap)
 
 ## références :
 1. Angular
