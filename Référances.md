@@ -13,6 +13,7 @@
 * [W3school](https://www.w3schools.com/)
 * [RxJs](https://rxjs-dev.firebaseapp.com/)
 * [Shoelace](http://shoelace.io/)
+* [footerPosition](https://medium.com/@zerox/keep-that-damn-footer-at-the-bottom-c7a921cb9551)
 2. Carte
 * [Leaflet](https://leafletjs.com/reference-1.6.0.html)
 * [MapBox](https://docs.mapbox.com/mapbox-gl-js/api/)
