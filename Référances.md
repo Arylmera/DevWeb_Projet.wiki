@@ -9,3 +9,4 @@
 ## références :
 * [leaflet](https://leafletjs.com/reference-1.6.0.html)
 * [mapBox](https://docs.mapbox.com/mapbox-gl-js/api/)
+* [routing](http://www.liedman.net/leaflet-routing-machine/)
