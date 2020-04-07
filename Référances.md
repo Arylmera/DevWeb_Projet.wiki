@@ -10,6 +10,7 @@
 ## références :
 1. Angular
 * [Angular-Material](https://material.angular.io/)
+* [MaterialDesign](https://material.io/components/sheets-bottom/#expanding-bottom-sheet)
 * [W3school](https://www.w3schools.com/)
 * [RxJs](https://rxjs-dev.firebaseapp.com/)
 * [Shoelace](http://shoelace.io/)
