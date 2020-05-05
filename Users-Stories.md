@@ -69,7 +69,7 @@ En tant qu'utilisateur
 Je veux voir une route entre mes points
 afin de savoir par ou aller
 ```
-<details><summary> User Storie Complète E</summary>
+<details><summary> User Storie Complète</summary>
 <p>
 
 Description 
