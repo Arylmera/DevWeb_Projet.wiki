@@ -10,7 +10,9 @@ Par la suite la personne 'contact' n'était pas joignable ou les information que
 ## Fonctionnement du groupe
 
 Nous avons du nous adapter au confinement, nos interactions ce sont donc faites par facebook et discorde.
-Etant un groupe très réduit cela fu facile de ce mettre en relation et de discuter continuellement des attentes de chacun vis a vis du travail des autres et de nos implémentations respectives. 
+Etant un groupe très réduit cela fu facile de ce mettre en relation et de discuter continuellement des attentes de chacun vis a vis du travail des autres et de nos implémentations respectives.
+
+----
 
 ## Résumé du travail personnel
 
