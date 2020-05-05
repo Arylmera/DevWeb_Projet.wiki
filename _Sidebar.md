@@ -1,5 +1,6 @@
 * [Home](https://github.com/Arylmera/DevWeb_Projet/wiki)
 * [UsersStories](https://github.com/Arylmera/DevWeb_Projet/wiki/Users-Stories)
+* [Approche du projet](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
 * [Technologies Utilisées](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologie-Utilisées)
 * [Architecture et Fonctionnement](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement)
 * [API](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
@@ -25,3 +26,5 @@
 * [R11](https://github.com/Arylmera/DevWeb_Projet/wiki/Liens)
 * [R12](https://github.com/Arylmera/DevWeb_Projet/wiki/Liens)
 * [R13](https://github.com/Arylmera/DevWeb_Projet/wiki/TestUnitaires)
+* [R14](https://github.com/Arylmera/DevWeb_Projet/wiki/Analyse-s%C3%A9curit%C3%A9)
+* [R15](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
