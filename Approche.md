@@ -1,25 +1,25 @@
-# Approche
-
-## Interactions avec le client
+# Interactions avec le client
 
 Nous n'avons eu que une réunion d'explication des demande par l'UCL à l'Ephec au début du projet.
 Par la suite la personne 'contact' n'était pas joignable ou les information que celle-ci nous fournissait venant du client étaient particulièrement restreintes.
 
 Vus l'absence de contacte avec le client, nous avons réaliser ce projet sur base des informations fournit par notre l'UCL au début de celui-ci.
 
-## Mise en valeur du projet
+# Mise en valeur du projet
 
 
-## Fonctionnement du groupe
+# Fonctionnement du groupe
 
 Nous avons du nous adapter au confinement, nos interactions ce sont donc faites par facebook et discorde.
 Etant un groupe très réduit cela fu facile de ce mettre en relation et de discuter continuellement des attentes de chacun vis a vis du travail des autres et de nos implémentations respectives.
 
 ----
 
-## Résumé du travail personnel
+# Résumé du travail personnel
 
-### Lemer Guillaume
+## Lemer Guillaume
+
+### Travail réalisé
 
 * Mise en place de la structure du projet
 * Implémentation de la liste des points
@@ -31,6 +31,16 @@ Etant un groupe très réduit cela fu facile de ce mettre en relation et de disc
 * Architecture du wiki
 * Complétion du wiki
 
-### Nilens Arnaud
+### Conclusion personnelle
 
-### Brochet Louis
+## Nilens Arnaud
+
+### Travail réalisé
+
+### Conclusion personnelle
+
+## Brochet Louis
+
+### Travail réalisé
+
+### Conclusion personnelle
