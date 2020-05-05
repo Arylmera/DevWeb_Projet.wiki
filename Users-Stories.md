@@ -24,8 +24,10 @@ afin de savoir où je vais
 Description 
 -----------
 Pouvoir afficher une carte centrée sur l'utilisateur.
-On doit pouvoir afficher tout les points disponibles avec une brève description ainsi qu'un bouton qui lance un itinéraire vers celui-ci.
-La carte doit pouvoir être utilisée seul en sélectionnant simplement les points 1 par 1 ou avec une présélection de points afin de permettre de faire une route.
+On doit pouvoir afficher tout les points disponibles avec une brève description
+ainsi qu'un bouton qui lance un itinéraire vers celui-ci.
+La carte doit pouvoir être utilisée seul en sélectionnant simplement
+les points 1 par 1 ou avec une présélection de points afin de permettre de faire une route.
 
 Interactions
 -----------
@@ -58,7 +60,8 @@ Prérequis
 une liste des points sélectionné dans un parcours doit pouvoir être chargé
 dans la carte afin de faire un circuit.
 Si aucun circuit n'est choisis,
-on doit pouvoir récupérer les informations d'un point afin de pouvoir lancer le trajet vers celui-ci.
+on doit pouvoir récupérer les informations
+d'un point afin de pouvoir lancer le trajet vers celui-ci.
 ```
 # 5. Parcours - Liste des trajets
 ```
@@ -76,7 +79,9 @@ afin de savoir par ou aller
 
 Description 
 -----------
-Pouvoir générer une route sur base des points choisis par l'utilisateur, ou alors, sur base d'une liste prédéfinie de points en fonction du trajet choisi dans les parcours au chargement de la carte
+Pouvoir générer une route sur base des points choisis par l'utilisateur,
+ou alors, sur base d'une liste prédéfinie de points
+en fonction du trajet choisi dans les parcours au chargement de la carte
 
 Interactions
 -----------
@@ -122,7 +127,9 @@ afin d'avoir plus d'info sur ou je vais
 
 Description 
 -----------
-Pouvoir récupérer les informations de wikipedia depuis leur api, les afficher sur les info d'un point et avoir une redirection vers la page wikipedia si celle la existe.
+Pouvoir récupérer les informations de wikipedia depuis leur api,
+les afficher sur les info d'un point
+et avoir une redirection vers la page wikipedia si celle la existe.
 
 Interactions
 -----------
@@ -149,11 +156,13 @@ si l'utilisateur se trouve à une certaine distance de ce point.
 ```
 # 10. QR code - API
 ```
-Les QR Codes permettrons aux utilisateurs d'arriver directement sur la page d'information du point d'intérêt.
+Les QR Codes permettrons aux utilisateurs d'arriver
+directement sur la page d'information du point d'intérêt.
 ```
 # 11. QR code - Scanner
 ```
-Les QR Codes permettrons aux utilisateurs d'arriver directement sur la page d'information du point d'intérêt.
+Les QR Codes permettrons aux utilisateurs d'arriver
+directement sur la page d'information du point d'intérêt.
 Gestion de la lecture du QR code par l'appareil
 ```
 # 12. Gestion Admin - Page administrateur
@@ -167,7 +176,8 @@ afin de pouvoir tenir le site web à jour.
 
 Description
 ------------
-Le but est de pouvoir afficher les différentes informations de la base de données  et de pouvoir ajouter, modifier et supprimer des données.
+Le but est de pouvoir afficher les différentes informations
+de la base de données  et de pouvoir ajouter, modifier et supprimer des données.
 
 Il y aura un tableau par table de données (points, parcours, catégories, médias)
 
