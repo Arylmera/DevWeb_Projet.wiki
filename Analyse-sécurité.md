@@ -1,6 +1,6 @@
 # Données a protéger
 
-# Vulnérabilitées
+# Vulnérabilités
 
 # Risques des menaces
 
@@ -8,7 +8,7 @@
 
 # Contre-Mesures
 
-# Mise en Oeuvres des Contres-Mesures
+# Mise en oeuvres des Contres-Mesures
 
 # Documentations des risques
 
