@@ -9,7 +9,10 @@
 * Base de données
 # Vulnérabilités
 ## Infrastructures
-* Serveur
+### Serveur web 
+Le code font-end est hébergé sur Firebase (Services Google). Il ne devrait pas avoir de problème de sécurité.
+### Serveur API et base de données
+Les deux services back-end sont hébergés sur des vps du cours d'Admin. Les vulnérabilités (ports, etc.) sont donc nombreuses étant donné que nous apprenons la sécurité.
 ## Données
 ## Front-End
 
@@ -20,14 +23,14 @@
 # Risques des menaces
 
 ## Corss-origin Resource Sharing (CORS)
-Le partage des ressources entre origines multiples consiste a ajouter des en-têtes aux requêtes HTTP afin de permettre à un utilisateur d'accéder à des ressources d'un serveur par un autre sereur. Ou encore d'injecter du code HTML dans un site web et avoir un impacte autant sur la page web, que sur ca base de donnée ou l'hébergeur.
+Le partage des ressources entre origines multiples consiste a ajouter des en-têtes aux requêtes HTTP afin de permettre à un utilisateur d'accéder à des ressources d'un serveur par un autre serveur. Ou encore d'injecter du code HTML dans un site web et avoir un impact autant sur la page web, que sur ca base de donnée ou l'hébergeur.
 
 # Classement des menaces
 
 # Contre-Mesures
 
 ## Corss-origin Resource Sharing (CORS)
-L'API CORS est implémenté dans tout majeur moteur de recherche et possède notament 2 en-tête principale :
+L'API CORS est implémenté dans tout majeur moteur de recherche et possède notamment 2 en-tête principale :
 1. `Access-Control-Allow-Origin` : celui-ci permet d’indiquer au navigateur les domaines autorisés à recevoir une réponse du serveur.
 2. `Access-Control-Allow-Credentials` : cet en-tête indique si les cookies doivent être transmis ou non dans la réponse.
 
