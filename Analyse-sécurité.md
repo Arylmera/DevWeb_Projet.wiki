@@ -2,14 +2,37 @@
 
 # Vulnérabilités
 
+## Front-End
+
+* Corss-origin Resource Sharing (CORS)
+
+## Back-End
+
 # Risques des menaces
+
+## Corss-origin Resource Sharing (CORS)
+Le partage des ressources entre origines multiples consiste a ajouter des en-têtes aux requêtes HTTP afin de permettre à un utilisateur d'accéder à des ressources d'un serveur par un autre sereur. Ou encore d'injecter du code HTML dans un site web et avoir un impacte autant sur la page web, que sur ca base de donnée ou l'hébergeur.
 
 # Classement des menaces
 
 # Contre-Mesures
 
+## Corss-origin Resource Sharing (CORS)
+L'API CORS est implémenté dans tout majeur moteur de recherche et possède notament 2 en-tête principale :
+1. `Access-Control-Allow-Origin` : celui-ci permet d’indiquer au navigateur les domaines autorisés à recevoir une réponse du serveur.
+2. `Access-Control-Allow-Credentials` : cet en-tête indique si les cookies doivent être transmis ou non dans la réponse.
+
 # Mise en oeuvres des Contres-Mesures
 
+## Corss-origin Resource Sharing (CORS)
+
+
 # Documentations des risques
+
+## Corss-origin Resource Sharing (CORS)
+
+* [CORS](https://developer.mozilla.org/fr/docs/Web/HTTP/CORS)
+* [Standart CORS](https://fetch.spec.whatwg.org/#http-cors-protocol)
+* [Sécurisation des communications HTML5](https://www.intrinsec.com/html-5-cross-origin-resource-sharing-securiser-communications-interdomaines/)
 
 # Maintenance
