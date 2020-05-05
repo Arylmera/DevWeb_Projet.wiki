@@ -17,7 +17,7 @@ Je veux voir une map
 afin de savoir où je vais
 ```
 <details><summary> User Storie Complète </summary>
-<p $bg-green-light>
+<p class="$bg-green-light">
 
 Description 
 -----------
