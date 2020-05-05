@@ -32,15 +32,25 @@ Etant un groupe très réduit cela fu facile de ce mettre en relation et de disc
 * Complétion du wiki
 
 ### Conclusion personnelle
+<details><summary> Conclusion </summary> <p>
+
+</p></details>
 
 ## Nilens Arnaud
 
 ### Travail réalisé
 
 ### Conclusion personnelle
+<details><summary> Conclusion </summary> <p>
+
+</p></details>
+
 
 ## Brochet Louis
 
 ### Travail réalisé
 
 ### Conclusion personnelle
+<details><summary> Conclusion </summary> <p>
+
+</p></details>
