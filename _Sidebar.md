@@ -6,7 +6,7 @@
 * [API](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
 * [Installation](https://github.com/Arylmera/DevWeb_Projet/wiki/Installation)
 * [Tests mis en place](https://github.com/Arylmera/DevWeb_Projet/wiki/Tests)
-* [Analyse Sécuritée](https://github.com/Arylmera/DevWeb_Projet/wiki/Analyse-s%C3%A9curit%C3%A9)
+* [Analyse Sécurité](https://github.com/Arylmera/DevWeb_Projet/wiki/Analyse-s%C3%A9curit%C3%A9)
 * [Workshop](https://github.com/Arylmera/DevWeb_Projet/wiki/WorkShops)
 * [Liens du projet](https://github.com/Arylmera/DevWeb_Projet/wiki/Liens)
 * [Références](https://github.com/Arylmera/DevWeb_Projet/wiki/Références)
