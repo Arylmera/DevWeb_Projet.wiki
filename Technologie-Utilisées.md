@@ -12,6 +12,10 @@ Angular fournit des pages web réactives et performantes sur le principe de la "
 
 Pour la carte, MapBox est une API de OpenStreetMap nous permettant de visualiser des cartes sous forme d'un modèle openSource. MapBox a une formule gratuite plus que suffisante pour les besoin de notre projet. Leaflet et sont module de Routing c'est retrouvé intégré en partie a MapBox ce qui permet une bonne interconnection entre les 2 services.
 
+* FireBase
+
+Nous avons décidé d'utiliser Firebase pour le hostring de notre projet. Firebase nous permet un déploiement simple et efficace par sont intégration a angular de manière native (module officiel). De plus, Firebase est maintenu par google, ce qui permet d'avoir un bon suivis, un support actif ainsi que une certitude du maintient de notre application et de leurs serveurs.
+
 ### Back-End
 * NodeJS
 * Express
