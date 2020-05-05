@@ -13,6 +13,8 @@
 
 -------
 
+<details><summary> Liste RX </summary> <p>
+
 * [R1](https://github.com/Arylmera/DevWeb_Projet/wiki)
 * [R2](https://github.com/Arylmera/DevWeb_Projet/wiki/Users-Stories)
 * [R3](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologie-Utilisées)
@@ -32,3 +34,5 @@
 * [R17](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
 * [R18](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
 * [R19](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
+
+</p></details>
