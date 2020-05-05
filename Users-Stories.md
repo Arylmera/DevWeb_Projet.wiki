@@ -50,6 +50,7 @@ Prérequis
 - Page de sélection des points pour trajet
 </p>
 </details>
+
 # 4. Parcours - Récupération des points de trajet
 ```
 une liste des points sélectionné dans un parcours doit pouvoir être chargé
@@ -101,6 +102,7 @@ Prérequis
 - Parcours implémenté
 </p>
 </details>
+
 # 7. Points d'intérêts - Liste des critères de sélection
 ```
 Afficher une liste de critères de sélection pour que
@@ -137,6 +139,7 @@ Prérequis
 - Choix api wikipedia
 </p>
 </details>
+
 # 9. Parcours - PopUp informations par géolocalisation
 ```
 PopUp de proposition d'ouverture des informations du point d'intérêt
@@ -188,6 +191,7 @@ Besoins
 
 </p>
 </details>
+
 # 13. Gestion Admin - API - gestion des données
 ```
 Gestion des données audio, vidéo, etc. 
