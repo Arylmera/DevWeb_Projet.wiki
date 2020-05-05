@@ -1,4 +1,4 @@
-* [Home](https://github.com/Arylmera/DevWeb_Projet/wiki)
+* [R1 Home](https://github.com/Arylmera/DevWeb_Projet/wiki)
 * [Architecture et Fonctionnement](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement)
 * [Technologies Utilisées](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologie-Utilisées)
 * [API](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
