@@ -1,3 +1,3 @@
-# Utilisation de l'api
+# Utilisation de l'API
 
-# Diagrame de l'api
+# Diagrame de l'API
