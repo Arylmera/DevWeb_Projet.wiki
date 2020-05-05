@@ -30,3 +30,5 @@
 * [R15](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
 * [R16](https://github.com/Arylmera/DevWeb_Projet/wiki/Références)
 * [R17](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
+* [R18](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
+* [R19](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
