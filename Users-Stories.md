@@ -1,3 +1,15 @@
+<details><summary>CLICK ME</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
+
 # 1. Points d'intérêts - Page Web Dynanimque
 ```
 En temps qu'utilisatuer
