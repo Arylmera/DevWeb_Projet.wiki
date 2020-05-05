@@ -16,6 +16,8 @@ Pour la carte, MapBox est une API de OpenStreetMap nous permettant de visualiser
 
 Nous avons décidé d'utiliser Firebase pour le hostring de notre projet. Firebase nous permet un déploiement simple et efficace par sont intégration a angular de manière native (module officiel). De plus, Firebase est maintenu par google, ce qui permet d'avoir un bon suivis, un support actif ainsi que une certitude du maintient de notre application et de leurs serveurs.
 
+De plus Firebase fournit une formule gratuite qui répond amplement a nos besoins.
+
 ### Back-End
 * NodeJS
 * Express
