@@ -21,3 +21,4 @@
 * [R9](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
 * [R10](https://github.com/Arylmera/DevWeb_Projet/wiki/Installation)
 * [R11](https://github.com/Arylmera/DevWeb_Projet/wiki/Liens)
+* [R12](https://github.com/Arylmera/DevWeb_Projet/wiki/Liens)
