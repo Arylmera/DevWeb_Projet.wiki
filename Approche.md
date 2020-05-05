@@ -18,13 +18,13 @@ Etant un groupe très réduit cela fu facile de ce mettre en relation et de disc
 
 * Mise en place de la structure du projet
 * Implémentation de la liste des points
-* Implémentation de la Carte
-* Implémentation des Trajets
-* Implémentation du Routing
+* Implémentation de la carte
+* Implémentation des trajets
+* Implémentation du routing
 * Implémentation des pages propre a chaque points
 * Implémentation de l'API wikipedia
-* Architecture du Wiki
-* Complétion du Wiki
+* Architecture du wiki
+* Complétion du wiki
 
 ### Nilens Arnaud
 
