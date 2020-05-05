@@ -1,8 +1,8 @@
-1. Points d'intérêts - Page Web Dynanimque
+# 1. Points d'intérêts - Page Web Dynanimque
 Page web contenant les informations d'un point d'intérêt
-2. Points d'intérêts - Liste de Points d'intérêt
+# 2. Points d'intérêts - Liste de Points d'intérêt
 Afficher une liste des points d'intérêts pour que les utilisateurs puissent choisir les points qu'ils veulent voir
-3. Carte - Affichage d'une map
+# 3. Carte - Affichage d'une map
 En tant qu'utilisateur
 Je veux voir une map
 afin de savoir où je vais
@@ -36,18 +36,18 @@ Prérequis
 - Points dans la base de donnée
 - Trajets dans la base de donnée
 - Page de sélection des points pour trajet
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
+# 4.
+# 5.
+# 6.
+# 7.
+# 8.
+# 9.
+# 10.
+# 11.
+# 12.
+# 13.
+# 14.
+# 15.
+# 16.
+# 17.
+# 18.
