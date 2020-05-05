@@ -5,7 +5,10 @@
 Nous n'avons eu que une réunion d'explication des demande par l'UCL à l'Ephec au début du projet.
 Par la suite la personne 'contact' n'était pas joignable ou les information que celle-ci nous fournissait venant du client étaient particulièrement restreintes.
 
+Vus l'absence de contacte avec le client, nous avons réaliser ce projet sur base des informations fournit par notre l'UCL au début de celui-ci.
+
 ## Mise en valeur du projet
+
 
 ## Fonctionnement du groupe
 
