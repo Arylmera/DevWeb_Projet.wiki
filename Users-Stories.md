@@ -46,7 +46,7 @@ En tant qu'utilisateur
 Je veux pouvoir voir les info de wikipedia
 afin d'avoir plus d'info sur ou je vais
 ```
-# 9. Parcours - PopUp des informations par géolocalisation
+# 9. Parcours - PopUp informations par géolocalisation
 ```
 PopUp de proposition d'ouverture des informations du point d'intérêt
 si l'utilisateur se trouve à une certaine distance de ce point.
@@ -55,11 +55,30 @@ si l'utilisateur se trouve à une certaine distance de ce point.
 ```
 Les QR Codes permettrons aux utilisateurs d'arriver directement sur la page d'information du point d'intérêt.
 ```
-# 11.
-# 12.
-# 13.
-# 14.
-# 15.
-# 16.
-# 17.
-# 18.
+# 11. QR code - Scanner
+```
+Les QR Codes permettrons aux utilisateurs d'arriver directement sur la page d'information du point d'intérêt.
+Gestion de la lecture du QR code par l'appareil
+```
+# 12. Gestion Admin - Page administrateur
+```
+En tant qu'administrateur du site
+Je veux pouvoir gérer les données et les informations du site web
+afin de pouvoir tenir le site web à jour.
+```
+# 13. Gestion Admin - API - gestion des données
+```
+Gestion des données audio, vidéo, etc. 
+```
+# 14. Gestion Admin - Authentification
+```
+Gérer l'authentification de l'administrateur (identifiants, sécurité,  etc.)
+```
+# 15. Gestion admin - Identifiants administrateur
+```
+Gérer l'authentification de l'administrateur (identifiants, sécurité, etc.)
+```
+# 16. Gestion admin 5) gérer l'upload des médias
+```
+Gérer l'ajout de médias dans la base de donnée
+```
