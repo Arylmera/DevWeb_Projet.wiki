@@ -12,8 +12,11 @@
 ### Serveur web 
 Le code font-end est hébergé sur Firebase (Services Google). Il ne devrait pas avoir de problème de sécurité.
 ### Serveur API et base de données
-Les deux services back-end sont hébergés sur des vps du cours d'Admin. Les vulnérabilités (ports, etc.) sont donc nombreuses étant donné que nous apprenons la sécurité.
+Les deux services back-end sont hébergés sur des vps du cours d'Admin. Les vulnérabilités (ports, accès, etc.) sont donc nombreuses étant donné que nous apprenons la sécurité.
+### SGBD 
+Pour le SGBD nous utilisons MySQL. À ce stade du projet la sécurité du SGBD est plus que minimale. Utilisation du user root, mot de passe faible. Nous n'avons pas encore vu comment sécuriser les communications
 ## Données
+###
 ## Front-End
 
 * Corss-origin Resource Sharing (CORS)
