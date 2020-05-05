@@ -1,7 +1,16 @@
-# Données a protéger
-
+# Biens à protéger
+## Infrastructures
+* Serveur Web (Firebase)
+* Serveur API et BDD (VPS)
+* SGBD (MySQL)
+## Données
+* Code Front-End (Angular)
+* Code API (Node.js)
+* Base de données
 # Vulnérabilités
-
+## Infrastructures
+* Serveur
+## Données
 ## Front-End
 
 * Corss-origin Resource Sharing (CORS)
