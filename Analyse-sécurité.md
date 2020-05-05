@@ -9,7 +9,7 @@
 * Base de données
 # Vulnérabilités
 ## Infrastructures
-### Serveur web 
+### Serveur Web 
 Le code font-end est hébergé sur Firebase (Services Google). Il ne devrait pas avoir de problème de sécurité mais nous n'avons aucun contrôle dessus.
 ### Serveur API et base de données
 Les deux services back-end sont hébergés sur des vps du cours d'Admin. Les vulnérabilités (ports, accès, etc.) sont donc nombreuses étant donné que nous apprenons la sécurité.
@@ -24,19 +24,23 @@ La sécurité des interactions avec l'api n'est pas géré (gestions des accès 
 Les données sont des informations publiques, il n'y a pas forcément de sécurité à avoir pour protéger l'accès aux informations. Néanmoins, les intéractions de modification des données et de leur structure ne sont pas sécurisées à cause du manque de sécurité sur les services qui l'appellent. 
 # Risques associés
 ## Infrastructures
-Étant donné les vulnérabilités de sécurité d'accès aux serveurs vps. On peut risquer un piratage des serveurs et/ou des services hébergés. Cela entraîne une menace de la disponibilité des serveurs répercutant directement la qualité de service de notre site web et ses fonctionnalités.
-Pour le serveur web on pourrait avoir des surprises inattendues.
+Étant donné les vulnérabilités de sécurité d'accès aux serveurs vps. On peut risquer un piratage des serveurs et/ou des services hébergés. Cela entraîne une menace de la disponibilité des serveurs répercutant directement la qualité de service de notre site Web et ses fonctionnalités.
+Pour le serveur Web on pourrait avoir des surprises inattendues.
 ## Données
 Les vulnérabilités de programmation dans les différents services menacent l'intégrité des données et de la structures de la base de données.
 # Classement des menaces
 1. Sécurité de l'API.
 2. Sécurité des vps.
-3. sécurité des programmes.
-4. Hébergement du serveur web.
-# Contre-Mesures
-## 
+3. Sécurité de la base de données.
+4. sécurité des programmes.
+5. Hébergement du serveur Web.
+# Contre-mesures
+## Communications sécurisées
+Les Certificats SSL sont déjà "installés" sur le serveur de l'API ainsi que sur les serveur Web.
 ## Corss-origin Resource Sharing (CORS)
-Le partage des ressources entre origines multiples consiste a ajouter des en-têtes aux requêtes HTTP afin de permettre à un utilisateur d'accéder à des ressources d'un serveur par un autre serveur. Ou encore d'injecter du code HTML dans un site web et avoir un impact autant sur la page web, que sur ca base de donnée ou l'hébergeur.
+Le partage des ressources entre origines multiples consiste a ajouter des en-têtes aux requêtes HTTP afin de permettre à un utilisateur d'accéder à des ressources d'un serveur par un autre serveur. Ou encore d'injecter du code HTML dans un site Web et avoir un impact autant sur la page Web, que sur sa base de données ou l'hébergeur.
+## Sécurité base de données
+Mettre en place une meilleure gestions des users -> ne plus utiliser le root, créer des users avec plus ou moins de privilèges.
 
 
 
