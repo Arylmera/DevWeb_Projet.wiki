@@ -1,48 +1,60 @@
 # 1. Points d'intérêts - Page Web Dynanimque
-Page web contenant les informations d'un point d'intérêt
+'''
+En temps qu'utilisatuer
+Je veux pouvoir aller sur une page web
+Afin de pouvoir interagir avec le site
+'''
 # 2. Points d'intérêts - Liste de Points d'intérêt
-Afficher une liste des points d'intérêts pour que les utilisateurs puissent choisir les points qu'ils veulent voir
+'''
+En tant qu'utilisateur
+Je veux voir une liste des points
+Afin de pouvoir choisir ou je veux aller
+'''
 # 3. Carte - Affichage d'une map
+'''
 En tant qu'utilisateur
 Je veux voir une map
 afin de savoir où je vais
-
-Description 
------------
-Pouvoir afficher une carte centrée sur l'utilisateur.
-On doit pouvoir afficher tout les points disponibles avec une brève description ainsi qu'un bouton qui lance un itinéraire vers celui-ci.
-La carte doit pouvoir être utilisée seul en sélectionnant simplement les points 1 par 1 ou avec une présélection de points afin de permettre de faire une route.
-
-Interactions
------------
-en cas de click sur un point, un popup apparait.
-ce popup comprends une brève description du point par l'appel GET
-http://localhost:3000/api/Points?idPoint='idDuPoint' :
-- Nom latin
-- Nom Français si existant 
-- Description
-- Bouton Info -> ouvre la page info du point
-- Bouton Route -> lance le trajet de la localisation vers le point
-
-Besoin
---------
-- Map dynamique
-- Géolocalisation
-- affichage de points
-- gestion de trajet
-
-Prérequis
---------
-- Points dans la base de donnée
-- Trajets dans la base de donnée
-- Page de sélection des points pour trajet
-# 4.
-# 5.
-# 6.
-# 7.
-# 8.
-# 9.
-# 10.
+'''
+# 4. Parcours - Récupération des points de trajet
+'''
+une liste des points sélectionné dans un parcours doit pouvoir être chargé
+dans la carte afin de faire un circuit.
+Si aucun circuit n'est choisis,
+on doit pouvoir récupérer les informations d'un point afin de pouvoir lancer le trajet vers celui-ci.
+'''
+# 5. Parcours - Liste des trajets
+'''
+Afficher une liste des trajets pour que les utilisateurs
+puissent choisir le trajet qu'ils souhaitent faire sur la carte
+'''
+# 6. Carte - Gestion des Routes
+'''
+En tant qu'utilisateur
+Je veux voir une route entre mes points
+afin de savoir par ou aller
+'''
+# 7. Points d'intérêts - Liste des critères de sélection
+'''
+Afficher une liste de critères de sélection pour que
+les utilisateurs puissent choisir un type de parcours.
+(nombre de kms, temps de parcours, faune, flore, saison)
+'''
+# 8. Parcours - Wikipedia
+'''
+En tant qu'utilisateur
+Je veux pouvoir voir les info de wikipedia
+afin d'avoir plus d'info sur ou je vais
+'''
+# 9. Parcours - PopUp des informations par géolocalisation
+'''
+PopUp de proposition d'ouverture des informations du point d'intérêt
+si l'utilisateur se trouve à une certaine distance de ce point.
+'''
+# 10. QR code - API
+'''
+Les QR Codes permettrons aux utilisateurs d'arriver directement sur la page d'information du point d'intérêt.
+'''
 # 11.
 # 12.
 # 13.
