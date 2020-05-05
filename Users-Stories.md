@@ -204,7 +204,7 @@ Gérer l'authentification de l'administrateur (identifiants, sécurité,  etc.)
 ```
 Gérer l'authentification de l'administrateur (identifiants, sécurité, etc.)
 ```
-# 16. Gestion admin 5) gérer l'upload des médias
+# 16. Gestion admin - gérer l'upload des médias
 ```
 Gérer l'ajout de médias dans la base de donnée
 ```
