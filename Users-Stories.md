@@ -10,7 +10,7 @@ Afin de pouvoir interagir avec le site
 ```
 En tant qu'utilisateur
 Je veux voir une liste des points
-Afin de pouvoir choisir ou je veux aller
+Afin de pouvoir choisir où je veux aller
 ```
 # 3. Carte - Affichage d'une map
 ```
@@ -24,7 +24,7 @@ afin de savoir où je vais
 Description 
 -----------
 Pouvoir afficher une carte centrée sur l'utilisateur.
-On doit pouvoir afficher tout les points disponibles avec une brève description
+On doit pouvoir afficher tous les points disponibles avec une brève description
 ainsi qu'un bouton qui lance un itinéraire vers celui-ci.
 La carte doit pouvoir être utilisée seule en sélectionnant simplement
 les points 1 par 1 ou avec une présélection de points afin de permettre de faire une route.
@@ -40,7 +40,7 @@ http://localhost:3000/api/Points?idPoint='idDuPoint' :
 - Bouton Info -> ouvre la page info du point
 - Bouton Route -> lance le trajet de la localisation vers le point
 
-Besoin
+Besoins
 --------
 - Map dynamique
 - Géolocalisation
@@ -49,15 +49,15 @@ Besoin
 
 Pré-requis
 --------
-- Points dans la base de donnée
-- Trajets dans la base de donnée
+- Points dans la base de données
+- Trajets dans la base de données
 - Page de sélection des points pour trajet
 </p>
 </details>
 
 # 4. Parcours - Récupération des points de trajet
 ```
-une liste des points sélectionnés dans un parcours doit pouvoir être chargé
+Une liste des points sélectionnés dans un parcours doit pouvoir être chargée
 dans la carte afin de faire un circuit.
 Si aucun circuit n'est choisi,
 on doit pouvoir récupérer les informations
@@ -85,26 +85,23 @@ en fonction du trajet choisi dans les parcours au chargement de la carte
 
 Interactions
 -----------
- - Bouton lancement de trajet
-On peut appuyer sur un bouton pour lancer le trajet entre les points choisis
-- Bouton affichage des points du trajet
-Appuyer sur un bouton ouvre un volet latéral qui montre les points actuels de la route
-- Bouton gestion trajet > 25 points
-On peut passer à la 2ème partie des points de la route en appuyant sur un bouton
+ - Bouton lancement de trajet -> On peut appuyer sur un bouton pour lancer le trajet entre les points choisis
+- Bouton affichage des points du trajet -> Appuyer sur un bouton ouvre un volet latéral qui montre les points actuels de la route
+- Bouton gestion trajet > 25 points -> On peut passer à la 2ème partie des points de la route en appuyant sur un bouton
 
-Besoin
+Besoins
 --------
 - Map dynamique
 - Géolocalisation
-- affichage de points
-- gestion de trajet
-- gestion de parcours
+- Affichage de points
+- Gestion de trajet
+- Gestion de parcours
 
 Pré-requis
 --------
 - Points dans la base de données
 - Trajets dans la base de données
-- Page de sélection des points pour trajet
+- Page de sélection des points pour le trajet
 - Map implémentée
 - Parcours implémenté
 </p>
