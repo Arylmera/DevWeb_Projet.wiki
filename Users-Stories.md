@@ -117,7 +117,7 @@ les utilisateurs puissent choisir un type de parcours.
 ```
 En tant qu'utilisateur
 Je veux pouvoir voir les informations de wikipedia
-afin d'avoir plus d'informations sur ou je vais
+afin d'avoir plus d'informations sur où je vais
 ```
 <details><summary> User Story Complète </summary>
 <p>
@@ -126,17 +126,16 @@ Description
 -----------
 Pouvoir récupérer les informations de wikipedia depuis leur api,
 les afficher sur les infos d'un point
-et avoir une redirection vers la page wikipedia si celle là existe.
+et avoir une redirection vers la page wikipedia si celle-là existe.
 
 Interactions
 -----------
- - Bouton ouverture page wiki
-En appuyant sur le bouton, la page wikipedia du point s'ouvre dans une nouvelle page
+ - Bouton ouverture page wiki -> En appuyant sur le bouton, la page wikipedia du point s'ouvre dans une nouvelle page
 
-Besoin
+Besoins
 --------
-- affichage de points
-- récupérations nom point
+- Affichage de points
+- Récupérations nom point
 
 Prérequis
 --------
@@ -186,17 +185,17 @@ Interactions
 ------------
 Chaque table fonctionnera de la même manière.
 
-Au dessus de la table on trouvera un bouton ajouter pour ajouter un élément dans le tableau. On y trouvera également un champ de recherche.
+Au-dessus de la table on trouvera un bouton ajouter pour ajouter un élément dans le tableau. On y trouvera également un champ de recherche.
 
-Pour chaque ligne (correspond à une entrée dans la table) on aura les informations de la base de données par colonne. Au bout de chaque ligne se trouvera, deux boutons : un bouton pour modifier la ligne et un bouton pour supprimer la ligne.
+Pour chaque ligne (correspond à une entrée dans la table) on aura les informations de la base de données par colonne. Au bout de chaque ligne, se trouvera deux boutons : un bouton pour modifier la ligne et un bouton pour supprimer la ligne.
 
 Quand on clique sur modifier, un pop-up apparait avec un formulaire de modification. Les champs seront déjà remplis des informations de la ligne. Il suffira de modifier les informations que l'on souhaite et cliquer sur valider. Si on souhaite annuler l'interaction il suffit de cliquer sur fermer.
 
 Besoins
 --------
- - un component service qui permet de faire le lien avec l'api
- - l'api qui fonctionne 
- - l'authentification qui fonctionne
+ - Un component service qui permet de faire le lien avec l'api
+ - L'api qui fonctionne 
+ - L'authentification qui fonctionne
 
 </p>
 </details>
