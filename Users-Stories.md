@@ -2,7 +2,7 @@
 
 # 1. Points d'intérêts - Page Web Dynanimque
 ```
-En temps qu'utilisatuer
+En temps qu'utilisateur
 Je veux pouvoir aller sur une page web
 Afin de pouvoir interagir avec le site
 ```
