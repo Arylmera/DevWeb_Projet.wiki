@@ -39,17 +39,13 @@ Les vulnérabilités de programmation dans les différents services menacent l'i
 Les Certificats SSL sont déjà "installés" sur le serveur de l'API ainsi que sur les serveur Web.
 ## Corss-origin Resource Sharing (CORS)
 Le partage des ressources entre origines multiples consiste a ajouter des en-têtes aux requêtes HTTP afin de permettre à un utilisateur d'accéder à des ressources d'un serveur par un autre serveur. Ou encore d'injecter du code HTML dans un site Web et avoir un impact autant sur la page Web, que sur sa base de données ou l'hébergeur.
-## Sécurité base de données
-Mettre en place une meilleure gestions des users -> ne plus utiliser le root, créer des users avec plus ou moins de privilèges.
 
-
-
-
-
-## Corss-origin Resource Sharing (CORS)
 L'API CORS est implémenté dans tout majeur moteur de recherche et possède notamment 2 en-tête principale :
 1. `Access-Control-Allow-Origin` : celui-ci permet d’indiquer au navigateur les domaines autorisés à recevoir une réponse du serveur.
 2. `Access-Control-Allow-Credentials` : cet en-tête indique si les cookies doivent être transmis ou non dans la réponse.
+
+## Sécurité base de données
+Mettre en place une meilleure gestions des users -> ne plus utiliser le root, créer des users avec plus ou moins de privilèges.
 
 # Mise en oeuvres des Contres-Mesures
 
