@@ -18,7 +18,7 @@ En tant qu'utilisateur
 Je veux voir une map
 afin de savoir où je vais
 ```
-<details><summary> User Storie Complète </summary>
+<details><summary> User Story Complète </summary>
 <p>
 
 Description 
@@ -26,13 +26,13 @@ Description
 Pouvoir afficher une carte centrée sur l'utilisateur.
 On doit pouvoir afficher tout les points disponibles avec une brève description
 ainsi qu'un bouton qui lance un itinéraire vers celui-ci.
-La carte doit pouvoir être utilisée seul en sélectionnant simplement
+La carte doit pouvoir être utilisée seule en sélectionnant simplement
 les points 1 par 1 ou avec une présélection de points afin de permettre de faire une route.
 
 Interactions
 -----------
-en cas de click sur un point, un popup apparait.
-ce popup comprends une brève description du point par l'appel GET
+en cas de clic sur un point, un popup apparait.
+ce popup comprend une brève description du point par l'appel GET
 http://localhost:3000/api/Points?idPoint='idDuPoint' :
 - Nom latin
 - Nom Français si existant 
@@ -47,7 +47,7 @@ Besoin
 - affichage de points
 - gestion de trajet
 
-Prérequis
+Pré-requis
 --------
 - Points dans la base de donnée
 - Trajets dans la base de donnée
@@ -57,9 +57,9 @@ Prérequis
 
 # 4. Parcours - Récupération des points de trajet
 ```
-une liste des points sélectionné dans un parcours doit pouvoir être chargé
+une liste des points sélectionnés dans un parcours doit pouvoir être chargé
 dans la carte afin de faire un circuit.
-Si aucun circuit n'est choisis,
+Si aucun circuit n'est choisi,
 on doit pouvoir récupérer les informations
 d'un point afin de pouvoir lancer le trajet vers celui-ci.
 ```
@@ -72,9 +72,9 @@ puissent choisir le trajet qu'ils souhaitent faire sur la carte
 ```
 En tant qu'utilisateur
 Je veux voir une route entre mes points
-afin de savoir par ou aller
+afin de savoir par où aller
 ```
-<details><summary> User Storie Complète</summary>
+<details><summary> User Story Complète</summary>
 <p>
 
 Description 
@@ -100,7 +100,7 @@ Besoin
 - gestion de trajet
 - gestion de parcours
 
-Prérequis
+Pré-requis
 --------
 - Points dans la base de données
 - Trajets dans la base de données
@@ -119,17 +119,17 @@ les utilisateurs puissent choisir un type de parcours.
 # 8. Parcours - Wikipedia
 ```
 En tant qu'utilisateur
-Je veux pouvoir voir les info de wikipedia
-afin d'avoir plus d'info sur ou je vais
+Je veux pouvoir voir les informations de wikipedia
+afin d'avoir plus d'informations sur ou je vais
 ```
-<details><summary> User Storie Complète </summary>
+<details><summary> User Story Complète </summary>
 <p>
 
 Description 
 -----------
 Pouvoir récupérer les informations de wikipedia depuis leur api,
-les afficher sur les info d'un point
-et avoir une redirection vers la page wikipedia si celle la existe.
+les afficher sur les infos d'un point
+et avoir une redirection vers la page wikipedia si celle là existe.
 
 Interactions
 -----------
@@ -171,7 +171,7 @@ En tant qu'administrateur du site
 Je veux pouvoir gérer les données et les informations du site web
 afin de pouvoir tenir le site web à jour.
 ```
-<details><summary> User Storie Complète </summary>
+<details><summary> User Story Complète </summary>
 <p>
 
 Description
@@ -185,7 +185,7 @@ On pourra accéder aux différents tableaux via un menu d'onglets.
 
 La page sera accessible et s'affichera après que l'administrateur se soit authentifié sur la page de connexion.
 
-Intéractions
+Interactions
 ------------
 Chaque table fonctionnera de la même manière.
 
@@ -193,7 +193,7 @@ Au dessus de la table on trouvera un bouton ajouter pour ajouter un élément da
 
 Pour chaque ligne (correspond à une entrée dans la table) on aura les informations de la base de données par colonne. Au bout de chaque ligne se trouvera, deux boutons : un bouton pour modifier la ligne et un bouton pour supprimer la ligne.
 
-Quand on clique sur modifier, un pop-up apparait avec un formulaire de modification. Les champs seront déjà remplis des informations de la ligne. Il suffira de modifier les informations que l'on souhaite et cliquer sur valider. Si on souhaite annuler l'intéraction il suffit de cliquer sur fermer.
+Quand on clique sur modifier, un pop-up apparait avec un formulaire de modification. Les champs seront déjà remplis des informations de la ligne. Il suffira de modifier les informations que l'on souhaite et cliquer sur valider. Si on souhaite annuler l'interaction il suffit de cliquer sur fermer.
 
 Besoins
 --------
@@ -218,5 +218,5 @@ Gérer l'authentification de l'administrateur (identifiants, sécurité, etc.)
 ```
 # 16. Gestion admin - gérer l'upload des médias
 ```
-Gérer l'ajout de médias dans la base de donnée
+Gérer l'ajout de médias dans la base de données
 ```
