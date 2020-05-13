@@ -7,6 +7,9 @@ Vus l'absence de contacte avec le client, nous avons réaliser ce projet sur bas
 
 # Mise en valeur du projet
 
+* Déploiement sur Firebase, viable à long terme
+* Utilisable dans Louvain-La-Neuve
+* Réels données fournies par l'institut agronomique de l'UCL
 
 # Fonctionnement du groupe
 
