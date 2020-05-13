@@ -50,7 +50,7 @@ Mettre en place une meilleure gestions des users -> ne plus utiliser le root, cr
 # Mise en oeuvres des Contres-Mesures
 
 ## Corss-origin Resource Sharing (CORS)
-
+Mise en place du CORS automatique au même titres que les autres sécurisées web par le hosting Firebase. 
 
 # Documentations des risques
 
