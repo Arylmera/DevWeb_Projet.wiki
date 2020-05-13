@@ -11,7 +11,7 @@
 * [Cours OpenClassroom Angular](https://openclassrooms.com/fr/courses/4668271-developpez-des-applications-web-avec-angular)
 * [Cours OpenClassroom Bootstrap](https://openclassrooms.com/fr/courses/1885491-prenez-en-main-bootstrap)
 
-## références :
+## Références :
 1. Angular
 * [Angular-Setup](https://angular.io/guide/setup-local)
 * [Angular-Material](https://material.angular.io/)
