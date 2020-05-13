@@ -27,7 +27,7 @@ Pouvoir afficher une carte centrée sur l'utilisateur.
 On doit pouvoir afficher tous les points disponibles avec une brève description
 ainsi qu'un bouton qui lance un itinéraire vers celui-ci.
 La carte doit pouvoir être utilisée seule en sélectionnant simplement
-les points 1 par 1 ou avec une présélection de points afin de permettre de faire une route.
+les points un par un ou avec une présélection de points afin de permettre de faire une route.
 
 Interactions
 -----------
@@ -85,9 +85,9 @@ en fonction du trajet choisi dans les parcours au chargement de la carte
 
 Interactions
 -----------
- - Bouton lancement de trajet -> On peut appuyer sur un bouton pour lancer le trajet entre les points choisis
+- Bouton lancement de trajet -> On peut appuyer sur un bouton pour lancer le trajet entre les points choisis
 - Bouton affichage des points du trajet -> Appuyer sur un bouton ouvre un volet latéral qui montre les points actuels de la route
-- Bouton gestion trajet > 25 points -> On peut passer à la 2ème partie des points de la route en appuyant sur un bouton
+- Bouton gestion trajet > 25 points -> On peut passer à la deuxième partie des points de la route en appuyant sur un bouton
 
 Besoins
 --------
@@ -111,13 +111,13 @@ Pré-requis
 ```
 Afficher une liste de critères de sélection pour que
 les utilisateurs puissent choisir un type de parcours.
-(nombre de kms, temps de parcours, faune, flore, saison)
+(nombre de kilomètres, temps de parcours, faune, flore, saison)
 ```
 # 8. Parcours - Wikipedia
 ```
 En tant qu'utilisateur
 Je veux pouvoir voir les informations de wikipedia
-afin d'avoir plus d'informations sur où je vais
+afin d'avoir plus d'informations sur l'endroit où je vais
 ```
 <details><summary> User Story Complète </summary>
 <p>
@@ -130,7 +130,7 @@ et avoir une redirection vers la page wikipedia si celle-là existe.
 
 Interactions
 -----------
- - Bouton ouverture page wiki -> En appuyant sur le bouton, la page wikipedia du point s'ouvre dans une nouvelle page
+- Bouton ouverture page wiki -> En appuyant sur le bouton, la page wikipedia du point s'ouvre dans une nouvelle page
 
 Besoins
 --------
@@ -141,7 +141,7 @@ Prérequis
 --------
 - Points dans la base de données
 - Page des points 
-- Choix api wikipedia
+- Choix API wikipedia
 </p>
 </details>
 
@@ -152,12 +152,12 @@ si l'utilisateur se trouve à une certaine distance de ce point.
 ```
 # 10. QR code - API
 ```
-Les QR Codes permettrons aux utilisateurs d'arriver
+Les QR Codes permettront aux utilisateurs d'arriver
 directement sur la page d'information du point d'intérêt.
 ```
 # 11. QR code - Scanner
 ```
-Les QR Codes permettrons aux utilisateurs d'arriver
+Les QR Codes permettront aux utilisateurs d'arriver
 directement sur la page d'information du point d'intérêt.
 Gestion de la lecture du QR code par l'appareil
 ```
@@ -173,28 +173,28 @@ afin de pouvoir tenir le site web à jour.
 Description
 ------------
 Le but est de pouvoir afficher les différentes informations
-de la base de données  et de pouvoir ajouter, modifier et supprimer des données.
+de la base de données et de pouvoir ajouter, modifier et supprimer des données.
 
 Il y aura un tableau par table de données (points, parcours, catégories, médias)
 
 On pourra accéder aux différents tableaux via un menu d'onglets.
 
-La page sera accessible et s'affichera après que l'administrateur se soit authentifié sur la page de connexion.
+La page sera accessible et s'affichera après que l'administrateur s'authentifie sur la page de connexion.
 
 Interactions
 ------------
 Chaque table fonctionnera de la même manière.
 
-Au-dessus de la table on trouvera un bouton ajouter pour ajouter un élément dans le tableau. On y trouvera également un champ de recherche.
+Au-dessus de la table, on trouvera un bouton "ajouter" pour ajouter un élément dans le tableau. On y trouvera également un champ de recherche.
 
-Pour chaque ligne (correspond à une entrée dans la table) on aura les informations de la base de données par colonne. Au bout de chaque ligne, se trouvera deux boutons : un bouton pour modifier la ligne et un bouton pour supprimer la ligne.
+Pour chaque ligne (correspondant à une entrée dans la table), on aura les informations de la base de données par colonne. Au bout de chaque ligne, il y a deux boutons : un bouton pour modifier la ligne et un bouton pour supprimer la ligne.
 
-Quand on clique sur modifier, un pop-up apparait avec un formulaire de modification. Les champs seront déjà remplis des informations de la ligne. Il suffira de modifier les informations que l'on souhaite et cliquer sur valider. Si on souhaite annuler l'interaction il suffit de cliquer sur fermer.
+Quand on clique sur "modifier", un pop-up apparait avec un formulaire de modifications. Les champs seront déjà remplis avec les informations de la ligne. Il suffira de modifier les informations que l'on souhaite et de cliquer sur valider. Si on souhaite annuler l'interaction, il suffit de cliquer sur fermer.
 
 Besoins
 --------
- - Un component service qui permet de faire le lien avec l'api
- - L'api qui fonctionne 
+ - Un component service qui permet de faire le lien avec l'API
+ - L'API qui fonctionne 
  - L'authentification qui fonctionne
 
 </p>
