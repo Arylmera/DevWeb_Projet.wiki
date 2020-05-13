@@ -1,4 +1,4 @@
-# Tests Unitaires
+# Tests unitaires
 
 Différents tests unitaires sont mis en place afin de tester différentes fonctions.
 Angular a une intégration automatique avec Karma et Jasmine afin de rendre le tout facile et simple à mettre en place.
