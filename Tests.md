@@ -12,6 +12,8 @@ dans la console de commande d'un projet angular
 
 Les test d'intégration sont réalisé de la même manière que les test unitaire, mais ceux-ci ce trouvent principalement dans les components et les services utilisant l'api ou fessant des requêtes externes.
 
+la même commande `ng test` est utilisé pour le lancement des test. Il est donc conseillé de séparer les Test d'intégration et les Tests Unitaires dans 2 dossier afin de pouvoir les exécuter séparément.
+
 # Test end to end
 
 # Code Coverage
