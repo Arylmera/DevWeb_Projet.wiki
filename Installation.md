@@ -1,6 +1,6 @@
-## Installation
+# Installation
 
-### Déploiement du site web chez FireBase
+## Déploiement du site web chez FireBase
 
 Le déploiement chez FireBase depuis un projet Angular est automatique, il suffit d'ajouter le module FireBase au projet
 * `npm install -g firebase-tools`
@@ -15,4 +15,4 @@ et enfin build et deployer le projet
 * `ng build`
 * `ng deploy`
 
-### Déploiement de l'api et de la base de donnée
+## Déploiement de l'api et de la base de donnée
