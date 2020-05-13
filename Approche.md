@@ -1,20 +1,20 @@
 # Interactions avec le client
 
-Nous n'avons eu que une réunion d'explication des demande par l'UCL à l'Ephec au début du projet.
-Par la suite la personne 'contact' n'était pas joignable ou les information que celle-ci nous fournissait venant du client étaient particulièrement restreintes.
+Nous n'avons eu qu'une réunion d'explications des demandes par l'UCL à l'EPHEC au début du projet.
+Par la suite, la personne de contact n'était pas joignable ou les informations que celle-ci nous fournissait venant du client étaient particulièrement restreintes.
 
-Vus l'absence de contacte avec le client, nous avons réaliser ce projet sur base des informations fournit par notre l'UCL au début de celui-ci.
+Vu l'absence de contact avec le client, nous avons réalisé ce projet sur base des informations fournies par notre contact à l'UCL.
 
 # Mise en valeur du projet
 
 * Déploiement sur Firebase, viable à long terme
 * Utilisable dans Louvain-La-Neuve
-* Réels données fournies par l'institut agronomique de l'UCL
+* Réelles données fournies par l'institut agronomique de l'UCL
 
 # Fonctionnement du groupe
 
-Nous avons du nous adapter au confinement, nos interactions ce sont donc faites par facebook et discorde.
-Etant un groupe très réduit cela fu facile de ce mettre en relation et de discuter continuellement des attentes de chacun vis a vis du travail des autres et de nos implémentations respectives.
+Nous avons dû nous adapter au confinement, nos interactions se sont donc faites par Facebook et Discord.
+En tant que groupe très réduit, cela fut facile de se mettre en relation et de discuter continuellement des attentes de chacun vis-à-vis du travail des autres et de nos implémentations respectives.
 
 ----
 
@@ -29,7 +29,7 @@ Etant un groupe très réduit cela fu facile de ce mettre en relation et de disc
 * Implémentation de la carte
 * Implémentation des trajets
 * Implémentation du routing
-* Implémentation des pages propre a chaque points
+* Implémentation des pages propres à chaque point
 * Implémentation de l'API wikipedia
 * Architecture du wiki
 * Complétion du wiki
