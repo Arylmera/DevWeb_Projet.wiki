@@ -1,7 +1,7 @@
 * [Home](https://github.com/Arylmera/DevWeb_Projet/wiki)
 * [Users stories](https://github.com/Arylmera/DevWeb_Projet/wiki/Users-Stories)
 * [Approche du projet](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
-* [Technologies utilisées](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologie-Utilisées)
+* [Technologies utilisées](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-utilis%C3%A9es)
 * [Architecture et fonctionnement](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement)
 * [API](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
 * [Installation](https://github.com/Arylmera/DevWeb_Projet/wiki/Installation)
