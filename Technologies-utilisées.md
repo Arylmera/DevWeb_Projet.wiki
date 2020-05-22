@@ -6,7 +6,7 @@
 ### Front-End
 * Angular
 
-Angular fournit des pages web réactives et performantes sur le principe d'une "One page App". Vu que les demandes de notre client se rapprochaient plus d'une application mais sous forme de page web, ceci nous permet de concilier les deux approches.
+Angular fournit des pages web réactives et performantes sur le principe d'une "One page App". Vu que les demandes de notre client se rapprochaient plus d'une application mais sous forme de page web, ceci nous permet de concilier les deux approches. Ce framework vient aussi avec une série de modules très intéressants et qui rendent plus facile le développement ou le theming de certains éléments. Nous avons, par exemple, beaucoup utilisé Material pour la mise en page. 
 
 * [MapBox](https://www.mapbox.com/) | [LeafLet](https://leafletjs.com/) | [Leaflet-Routing-Machine](http://www.liedman.net/leaflet-routing-machine/)
 
