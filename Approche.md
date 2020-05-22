@@ -37,6 +37,8 @@ En tant que groupe très réduit, cela fut facile de se mettre en relation et de
 ### Conclusion personnelle
 <details><summary> Conclusion </summary> <p>
 
+Durant ce projet, j'ai pu plus me plonger dans le monde du Front-End. Apprendre Angular et nombre de ces framework. J'ai pu également apprendre de nombreuses choses sur le fonctionnement des cartes et des système de coordonnées étant donnée que je me suis majoritairement concentrée sur la carte. Personnellement je retire de nouvelles connaissance de projet aussi bien sur le plan du développement en groupe, sur la gestion d'une équipe et du temps , mais aussi sur le plan purement technique et notamment la manière d'aborder son code ( Extrême programming par exemple) qui prends maintenant beaucoup plus son sens personnellement. Je suis dans l'ensemble satisfais ce projet que nous avons pu réaliser. Nous nous étions attaqué a quelque chose de tout nouveau pour nous (Angular) et vraiment pas des plus facile a aborder de prime a bord. Mais le résultat que nous avons obtenus après ce travail me convient et me donne des pistes d'amélioration aussi bien pour ce projet que pour de futures projets.
+
 </p></details>
 
 ## Nilens Arnaud
