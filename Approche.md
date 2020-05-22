@@ -43,8 +43,19 @@ En tant que groupe très réduit, cela fut facile de se mettre en relation et de
 
 ### Travail réalisé
 
+* Component de navigation
+* Component d'accueil
+* Component de login/inscription
+* Implémentation des comptes utilisateurs
+* Implémentation du scanner de QR Code
+* Implémentation des intercepteurs d'erreurs HTTP
+* Implémentation des Guards
+* Implémentation du service d'alertes
+
 ### Conclusion personnelle
 <details><summary> Conclusion </summary> <p>
+
+Le travail que j'ai réalisé durant ce projet se trouvait plus être du développement FrontEnd je me suis familiarisé avec celui-ci. J'ai découvert de nouveaux frameworks, de nouveaux langages et de nouvelles façons de travailler. J'ai également développé de nouveaux automatismes, comme la manière de structurer ou organiser mes projets. En conclusion, je pense que ce projet fut très enrichissant et marque déjà une première approche vers les milieu professionnel.
 
 </p></details>
 
