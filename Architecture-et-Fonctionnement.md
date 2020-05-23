@@ -7,6 +7,6 @@
 Un utilisateur à été créé dans la base de données. Il possède tous les droits uniquement sur cette base de données.
 
 Script SQL pour créer l'utilisateur : 
-[!](https://github.com/louisBrochet/devWebRestAPI/blob/master/db/script%20user.png)
+![https://github.com/louisBrochet/devWebRestAPI/blob/master/db/script%20user.png]
 ## API
 Vous pouvez retrouver la documentation de l'API ici : [SwaggerHub](https://app.swaggerhub.com/apis-docs/louisBrochet5/devWebRestApi/1.0.0)
