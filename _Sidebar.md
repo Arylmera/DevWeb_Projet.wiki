@@ -17,8 +17,8 @@
 
 * [R1](https://github.com/Arylmera/DevWeb_Projet/wiki)
 * [R2](https://github.com/Arylmera/DevWeb_Projet/wiki/Users-Stories)
-* [R3](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées)
-* [R4](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées)
+* [R3](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées#front-end)
+* [R4](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées#back-end)
 * [R5](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement)
 * [R6](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
 * [R7](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées)
