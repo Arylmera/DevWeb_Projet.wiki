@@ -43,17 +43,24 @@ Le partage des ressources entre origines multiples consiste à ajouter des en-t�
 L'API CORS est implémenté dans tout moteur de recherche majeur et possède notamment deux en-têtes principales :
 1. `Access-Control-Allow-Origin` : celui-ci permet d’indiquer au navigateur les domaines autorisés à recevoir une réponse du serveur.
 2. `Access-Control-Allow-Credentials` : cet en-tête indique si les cookies doivent être transmis ou non dans la réponse.
-
+## Système d'authentification pour l'API
+Il faudrait installer une authentification pour l'API.
 ## Sécurité de la base de données
-Mettre en place une meilleure gestion des users -> ne plus utiliser le root, créer des users avec plus ou moins de privilèges.
+Rendre inaccessible la base de données depuis l'extérieur et mettre en place une meilleure gestion des users -> ne plus utiliser le root, créer des users avec plus ou moins de privilèges.
 
 # Mise en oeuvre des contres-mesures
-
+## Base de données
+Mise en place d'un utilisateur 'api' sur la base de données de la solution qui n'a de de droit que sur cette base de données. En effet, nous n'avons pas besoin d'autres utilisateur vu que la base de données n'est utilisé que par l'api qui a besoin de tous les droits.
+## API
+Mise en place d'une sécurité par clé 'maison'. Pour pour faire une requête sur l'API, il faut posséder la clé secrète et la renseigner dans les paramètres de requête avec le bon nom de paramètre. Un middleware est lancé à chaque requête pour vérifier la clé. L'API renvoie une réponse 401 dans le cas ou la clé est erronée ou inexistante.
 ## Cross-Origin Resource Sharing (CORS)
 Mise en place du CORS automatique au même titre que les autres sécurisées web par le hosting Firebase. 
 
 # Documentations des risques
-
+## Base de données
+[Top 10 des risques de sécurité sur les base de données](https://www.globalsecuritymag.fr/IMG/pdf/Top_Ten_Database_Threats_IMPERVA.pdf)
+## API
+[Sécurité API](https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/)
 ## Cross-Origin Resource Sharing (CORS)
 
 * [CORS](https://developer.mozilla.org/fr/docs/Web/HTTP/CORS)
@@ -61,3 +68,5 @@ Mise en place du CORS automatique au même titre que les autres sécurisées web
 * [Sécurisation des communications HTML5](https://www.intrinsec.com/html-5-cross-origin-resource-sharing-securiser-communications-interdomaines/)
 
 # Maintenance
+## API et base de données
+pour ces deux services, il est aisé de pouvoir les réinstaller (fichiers de back-up, simplicité des services et de déploiement) et vu la simplicité du code on peut améliorer la sécurité des deux services facilement. Lecture des logs sur les VPS.
