@@ -16,6 +16,8 @@ La même commande `ng test` est utilisé pour le lancement des tests. Il est don
 
 # Test end to end
 
+Nous n'avons pas encore mis en place de test end to end pour ce projet.
+
 # Code Coverage
 
 ![Code Coverage](https://github.com/Arylmera/DevWeb_Projet/blob/master/Documents/CodeCoverage.png)
