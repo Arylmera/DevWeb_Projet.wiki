@@ -8,7 +8,7 @@
 * [Tests mis en place](https://github.com/Arylmera/DevWeb_Projet/wiki/Tests)
 * [Analyse de la sécurité](https://github.com/Arylmera/DevWeb_Projet/wiki/Analyse-s%C3%A9curit%C3%A9)
 * [Workshop](https://github.com/Arylmera/DevWeb_Projet/wiki/WorkShops)
-* [Liens du projet](https://github.com/Arylmera/DevWeb_Projet/wiki/Liens)
+* [Liens du projet](https://github.com/Arylmera/DevWeb_Projet/wiki/Liens-du-projet)
 * [Références](https://github.com/Arylmera/DevWeb_Projet/wiki/Références)
 
 -------
