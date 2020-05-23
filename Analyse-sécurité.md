@@ -69,7 +69,9 @@ Mise en place du CORS automatique au même titre que les autres sécurisées web
 
 # Maintenance
 ## Site web FireBase
-En ce qui concerne la maintenance du site web en lui même, ceci est majoritairement pris en charge par Fireabase. Le maintient de ce service n'est pas de notre ressort, et google nous garantis la disponibilité de notre site. Pour une maintenance des fichiers interne, un simple re déploiement avec la commande `ng deploy` permet de mettre l'entièreté du site a jour (voir section installation)
+En ce qui concerne la maintenance du site web en lui même, ceci est majoritairement pris en charge par Fireabase. Le maintient de ce service n'est pas de notre ressort, et google nous garantis la disponibilité de notre site. Pour une maintenance des fichiers interne, un simple re déploiement avec la commande `ng deploy` permet de mettre l'entièreté du site a jour (voir section installation). 
+
+De plus, le redéploiement du site ne coupe pas la disponibilité de celui-ci. Durant tout le processus automatique de redéploiement le site reste disponible pour les utilisateurs et la transition ce fait lors du chargement d'une page.
 
 ## API et base de données
 pour ces deux services, il est aisé de pouvoir les réinstaller (fichiers de back-up, simplicité des services et de déploiement) et vu la simplicité du code on peut améliorer la sécurité des deux services facilement. Lecture des logs sur les VPS.
