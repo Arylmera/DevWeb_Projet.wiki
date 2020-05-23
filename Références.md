@@ -27,6 +27,9 @@
 * [Leaflet-Routing-Machine](http://www.liedman.net/leaflet-routing-machine/)
 * [leaflet-Routing-Machine-API](https://www.liedman.net/leaflet-routing-machine/api/)
 * [esri](https://www.esri.com/fr-fr/home)
-3. API
+3. API et base de données
 * [Https sur serveur nodejs](https://itnext.io/node-express-letsencrypt-generate-a-free-ssl-certificate-and-run-an-https-server-in-5-minutes-a730fbe528ca)
 * [Certbot](https://certbot.eff.org/)
+* [W3school](https://www.w3schools.com/)
+* [Medium](https://medium.com/)
+* [Npmjs](https://www.npmjs.com/)
