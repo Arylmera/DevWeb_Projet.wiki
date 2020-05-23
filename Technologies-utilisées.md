@@ -15,8 +15,7 @@ De plus, Firebase fournit une formule gratuite qui répond amplement à nos beso
 
 # Back-End
 ## NodeJS
-
-## Express
+Nous avons fait le choix de cette technologie car elle est légère, rapide, simple à mettre en place, convient pour tout type de projet et nous connaissons bien son langage de programmation.
 
 # Base de données
 Nous avons choisis MySQL comme SGBD parce que c'est l'outil de base de données que nous savons le mieux gérer et aussi parce qu'il convient parfaitement à nos usages pour la solution Web. En effet, par rapport à notre solution, une base de données structurée, simple et rapide est nécessaire. 
