@@ -3,7 +3,6 @@
 * [Approche du projet](https://github.com/Arylmera/DevWeb_Projet/wiki/Approche)
 * [Technologies utilisées](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-utilis%C3%A9es)
 * [Architecture et fonctionnement](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement)
-* [API](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
 * [Installation](https://github.com/Arylmera/DevWeb_Projet/wiki/Installation)
 * [Tests mis en place](https://github.com/Arylmera/DevWeb_Projet/wiki/Tests)
 * [Analyse de la sécurité](https://github.com/Arylmera/DevWeb_Projet/wiki/Analyse-s%C3%A9curit%C3%A9)
