@@ -21,3 +21,7 @@ Nous n'avons pas encore mis en place de test end to end pour ce projet.
 # Code Coverage
 
 ![Code Coverage](https://github.com/Arylmera/DevWeb_Projet/blob/master/Documents/CodeCoverage.png)
+
+# Tests API
+
+Nous effectuons nos tests d'API avec l'outil Postman. Cet outil permet de créer des collections de tests automatisées. On peut donc tester les différents endpoints ou même créer des tests personnalisées pour des fonctionnalités spécifiques à notre API. Nous avons mis en place une collection tests pour s'assurer du bon fonctionnement de l'api. 
