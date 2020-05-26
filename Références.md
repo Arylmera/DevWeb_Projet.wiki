@@ -33,3 +33,6 @@
 * [W3school](https://www.w3schools.com/)
 * [Medium](https://medium.com/)
 * [Npmjs](https://www.npmjs.com/)
+* [Postman](https://www.postman.com/)
+* [Swagger](https://swagger.io/)
+* [Insomnia](https://insomnia.rest/)
