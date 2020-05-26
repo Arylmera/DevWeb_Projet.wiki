@@ -19,7 +19,7 @@
 * [R3](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées#front-end)
 * [R4](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées#back-end)
 * [R5](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement#architecture-de-la-solution)
-* [R6](https://github.com/Arylmera/DevWeb_Projet/wiki/API)
+* [R6](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement#architecture-de-la-solution)
 * [R7](https://github.com/Arylmera/DevWeb_Projet/wiki/Technologies-Utilisées#base-de-données)
 * [R8](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement#architecture-de-la-base-de-données)
 * [R9](https://github.com/Arylmera/DevWeb_Projet/wiki/Architecture-et-Fonctionnement#api)
