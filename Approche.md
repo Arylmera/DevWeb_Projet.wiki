@@ -65,8 +65,13 @@ Le travail que j'ai réalisé durant ce projet se trouvant plus être du dévelo
 ## Brochet Louis
 
 ### Travail réalisé
-
+* API 
+* Base de données
+* Implémentation de la partie administration du site
+* Déploiement de l'API et de la base de données
+* Sécurité de l'API et de la base de données
+* Complétion du wiki
 ### Conclusion personnelle
 <details><summary> Conclusion </summary> <p>
-
+Ce projet m'a permis de me rendre compte des différentes parties que comporte un projet Web. J'ai découvert de nouvelles technologies, de nouveaux outils, ainsi que de nouvelles pratiques qui, à mon sens, sont très formatives et constituent une bonne expérience pour se préparer à l'avenir. Cela m'a également conforté dans l'idée que j'aimerais me diriger vers le développement pour le stage de 3ème année ainsi que pour mes futurs emplois.
 </p></details>
